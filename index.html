@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación Completa: Estructuralismo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .slide {
+            display: none;
+        }
+        .slide.active {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .slide-container {
+            min-height: 75vh;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white flex flex-col justify-center items-center min-h-screen p-4">
+
+    <div id="presentation-container" class="w-full max-w-5xl bg-slate-800 rounded-2xl shadow-2xl overflow-hidden">
+        
+        <!-- Slide Container -->
+        <div class="slide-container p-8 sm:p-12 md:p-16 flex justify-center items-center">
+<!-- === TEMA 1: SAUSSURE Y EL ORIGEN DEL ESTRUCTURALISMO === -->
+
+            <!-- Slide 1: Título Saussure -->
+            <div class="slide active w-full">
+                <div class="text-center flex flex-col justify-center items-center h-full" style="min-height: 60vh; background-image: url('https://images.unsplash.com/photo-1516116216624-53e6973bea12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80'); background-size: cover; background-position: center; border-radius: 1rem;">
+                    <div class="bg-slate bg-opacity-70 p-8 rounded-xl">
+                        <p class="text-lg font-bold text-cyan-400">TEMA 1</p>
+                        <h1 class="text-4xl md:text-6xl font-black text-white mb-4 tracking-tight">SAUSSURE Y EL ORIGEN DEL ESTRUCTURALISMO</h1>
+                        <p class="text-xl md:text-2xl text-gray-300">¿Somos dueños de nuestro lenguaje o el lenguaje es dueño de nosotros?</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Ferdinand de Saussure -->
+            <div class="slide w-full">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="text-center md:text-left">
+                        <h2 class="text-4xl font-bold text-cyan-400 mb-4">Ferdinand de Saussure</h2>
+                        <p class="text-2xl font-light text-gray-400 mb-6">(1857-1913)</p>
+                        <ul class="space-y-4 text-lg text-left">
+                            <li class="flex items-start"><span class="text-cyan-400 mr-3 text-2xl">🗣️</span> Lingüista suizo, padre de la lingüística moderna.</li>
+                            <li class="flex items-start"><span class="text-cyan-400 mr-3 text-2xl">📖</span> Obra clave: <i class="font-semibold">Curso de lingüística general</i> (1915).</li>
+                            <li class="flex items-start"><span class="text-cyan-400 mr-3 text-2xl">🏗️</span> Su método sentó las bases para el estructuralismo.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <img src="im2.png" alt="Ferdinand de Saussure" class="rounded-lg shadow-lg mx-auto grayscale hover:grayscale-0 transition-all duration-300" style="max-height: 400px; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Lengua vs. Habla -->
+            <div class="slide w-full">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-cyan-400">Idea 1: Lengua vs. Habla (Langue vs. Parole)</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                    <div class="bg-slate-700 p-6 rounded-lg border border-slate-600">
+                        <h3 class="text-2xl font-bold mb-3 text-red-400">HABLA (Parole)</h3>
+                        <p class="text-lg">Acto individual y concreto. Lo que una persona dice en un momento específico.</p>
+                        <div class="text-6xl mt-4">🗣️</div>
+                    </div>
+                    <div class="bg-slate-700 p-6 rounded-lg border border-slate-600">
+                        <h3 class="text-2xl font-bold mb-3 text-green-400">LENGUA (Langue)</h3>
+                        <p class="text-lg">Sistema social y abstracto. Las reglas del juego que todos compartimos.</p>
+                        <div class="text-6xl mt-4">📚</div>
+                    </div>
+                </div>
+                <p class="text-center mt-8 text-lg bg-cyan-900/50 text-cyan-300 p-4 rounded-md">El estructuralismo se enfoca en la <span class="font-bold">LENGUA</span>, el sistema impersonal.</p>
+            </div>
+            
+            <!-- Slide 4: El Signo Lingüístico -->
+            <div class="slide w-full">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-cyan-400">Idea 2: El Signo Lingüístico</h2>
+                <div class="bg-slate-700 p-8 rounded-lg max-w-2xl mx-auto text-center border border-slate-600">
+                    <p class="text-xl mb-6">El signo une un <span class="text-red-400 font-bold">Significado</span> y un <span class="text-green-400 font-bold">Significante</span>.</p>
+                    <div class="flex flex-col md:flex-row justify-around items-center space-y-6 md:space-y-0">
+                        <div class="flex flex-col items-center">
+                            <span class="text-red-400 font-bold text-2xl mb-2">Significado</span>
+                            <p class="mb-2">(El concepto)</p>
+                            <div class="text-7xl p-4 bg-slate-600 rounded-full">🌷</div>
+                        </div>
+                        <div class="text-4xl text-cyan-400 font-thin">+</div>
+                        <div class="flex flex-col items-center">
+                            <span class="text-green-400 font-bold text-2xl mb-2">Significante</span>
+                            <p class="mb-2">(La imagen acústica)</p>
+                            <div class="text-4xl p-4 font-mono bg-slate-600 rounded-lg">/f-l-o-r/</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 5: La Arbitrariedad del Signo -->
+            <div class="slide w-full text-center">
+                 <h2 class="text-3xl md:text-4xl font-bold text-cyan-400 mb-6">La Arbitrariedad del Signo</h2>
+                 <p class="text-xl max-w-3xl mx-auto mb-8">La relación entre significado y significante es <span class="bg-red-500 text-white px-2 py-1 rounded">ARBITRARIA</span>. Es una convención social.</p>
+                 <div class="flex justify-center items-center">
+                     <div class="text-9xl">☀️</div>
+                     <div class="grid grid-cols-1 gap-4 text-left ml-10 text-2xl">
+                         <div class="bg-slate-700 p-3 rounded-lg"><span class="font-bold text-green-400">Español:</span> Sol</div>
+                         <div class="bg-slate-700 p-3 rounded-lg"><span class="font-bold text-green-400">Inglés:</span> Sun</div>
+                         <div class="bg-slate-700 p-3 rounded-lg"><span class="font-bold text-green-400">Francés:</span> Soleil</div>
+                     </div>
+                 </div>
+            </div>
+
+            <!-- Slide 6: El Valor es Diferencial -->
+            <div class="slide w-full">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-6 text-cyan-400">Idea 3: El Valor es Diferencial</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="text-lg">
+                        <p class="mb-4">Los signos no tienen valor por sí mismos, sino por su <span class="font-bold text-red-400">relación de oposición</span> con los demás.</p>
+                        <blockquote class="border-l-4 border-cyan-400 pl-4 py-2 italic text-xl text-gray-300 my-6">"En la lengua no hay más que diferencias".</blockquote>
+                        <p>Como una pieza de ajedrez: su valor depende de su posición en el tablero.</p>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1580541832626-2a7131ee809f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1923&q=80" alt="Ajedrez" class="rounded-lg shadow-lg mx-auto">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Sincronía vs. Diacronía -->
+            <div class="slide w-full">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-cyan-400">Idea 4: Sincronía vs. Diacronía</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                    <div class="bg-slate-700 p-6 rounded-lg border border-slate-600">
+                        <h3 class="text-2xl font-bold mb-3 text-red-400">DIACRONÍA</h3>
+                        <p class="text-lg">Estudio histórico. La evolución del lenguaje a través del tiempo.</p>
+                        <div class="text-6xl mt-4">🎞️</div>
+                    </div>
+                    <div class="bg-slate-700 p-6 rounded-lg border border-slate-600">
+                        <h3 class="text-2xl font-bold mb-3 text-green-400">SINCRONÍA</h3>
+                        <p class="text-lg">Estudio del sistema en un momento concreto. Las reglas de ahora.</p>
+                        <div class="text-6xl mt-4">📸</div>
+                    </div>
+                </div>
+                <p class="text-center mt-8 text-lg bg-cyan-900/50 text-cyan-300 p-4 rounded-md">El estructuralismo prioriza el análisis <span class="font-bold">SINCRÓNICO</span>.</p>
+            </div>
+            
+            <!-- Slide 8: Conclusión Saussure -->
+            <div class="slide w-full text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-red-500 mb-6">Conclusión: La Implicación Antihumanista</h2>
+                <div class="max-w-3xl mx-auto space-y-4 text-lg">
+                    <p>El lenguaje es una <span class="font-bold text-cyan-400">estructura social</span> que nos precede y condiciona.</p>
+                    <p>El sujeto libre y consciente del humanismo es cuestionado.</p>
+                    <p class="text-2xl font-bold bg-slate-700 p-4 rounded-lg mt-6">El centro de análisis pasa del <span class="line-through text-gray-500">'YO'</span> a la <span class="text-cyan-400">'ESTRUCTURA'</span>.</p>
+                </div>
+            </div>
+
+
+            <!-- === TEMA 2: LÉVI-STRAUSS Y LA ANTROPOLOGÍA ESTRUCTURALISTA === -->
+
+            <!-- Slide 9: Título Lévi-Strauss Antropología -->
+            <div class="slide w-full">
+                <div class="text-center flex flex-col justify-center items-center h-full" style="min-height: 60vh;  background-size: cover; background-position: center; border-radius: 1rem;">
+                    <div class=" bg-opacity-70 p-8 rounded-xl">
+                        <p class="text-lg font-bold text-cyan-400">TEMA 2</p>
+                        <h1 class="text-4xl md:text-6xl font-black text-white mb-4 tracking-tight">LÉVI-STRAUSS Y LA ANTROPOLOGÍA ESTRUCTURALISTA</h1>
+                        <p class="text-xl md:text-2xl text-gray-300">Leyendo la cultura como un lenguaje.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: La Conexión Clave -->
+            <div class="slide w-full">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h2 class="text-4xl font-bold text-cyan-400 mb-4">La Conexión Clave</h2>
+                        <p class="text-2xl font-light text-gray-400 mb-6">De la Lingüística a la Antropología</p>
+                        <ul class="space-y-4 text-lg">
+                            <li class="flex items-start"><span class="text-cyan-400 mr-3 text-2xl">🤝</span>Encuentro clave con el lingüista <strong class="text-white">Roman Jakobson</strong>.</li>
+                            <li class="flex items-start"><span class="text-cyan-400 mr-3 text-2xl">💡</span><strong class="font-semibold">Idea Central:</strong> Aplicar el método de la lingüística a la antropología.</li>
+                            <li class="flex items-start"><span class="text-cyan-400 mr-3 text-2xl">🎯</span><strong class="font-semibold">Objetivo:</strong> Encontrar las "constantes universales" de la mente humana.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Claude_L%C3%A9vi-Strauss.jpg/800px-Claude_L%C3%A9vi-Strauss.jpg" alt="Claude Lévi-Strauss" class="rounded-lg shadow-lg mx-auto grayscale hover:grayscale-0 transition-all duration-300" style="max-height: 400px; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 11: La Cultura como Lenguaje -->
+            <div class="slide w-full">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-cyan-400">La Cultura como Lenguaje</h2>
+                <p class="text-center text-xl max-w-3xl mx-auto mb-8">Los fenómenos culturales son sistemas de comunicación con sus propias reglas (estructuras), como:</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-slate-700 p-6 rounded-lg border border-slate-600">
+                        <div class="text-6xl mb-4">👨‍👩‍👧‍👦</div>
+                        <h3 class="text-2xl font-bold text-white">Sistemas de Parentesco</h3>
+                    </div>
+                    <div class="bg-slate-700 p-6 rounded-lg border border-slate-600">
+                        <div class="text-6xl mb-4">👹</div>
+                        <h3 class="text-2xl font-bold text-white">Mitos</h3>
+                    </div>
+                    <div class="bg-slate-700 p-6 rounded-lg border border-slate-600">
+                        <div class="text-6xl mb-4">💍</div>
+                        <h3 class="text-2xl font-bold text-white">Ritos Matrimoniales</h3>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 12: El Pensamiento "Salvaje" -->
+            <div class="slide w-full">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-cyan-400">Pensamiento "Salvaje": No es inferior, sino diferente</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                    <div class="bg-slate-700 p-6 rounded-lg border border-slate-600">
+                        <h3 class="text-2xl font-bold mb-3 text-orange-400">Ingeniero (Moderno)</h3>
+                        <p class="text-lg">Crea signos artificiales para dominar la naturaleza.</p>
+                        <div class="text-6xl mt-4">⚙️</div>
+                    </div>
+                    <div class="bg-slate-700 p-6 rounded-lg border border-slate-600">
+                        <h3 class="text-2xl font-bold mb-3 text-green-400">Bricoleur ("Salvaje")</h3>
+                        <p class="text-lg">Usa signos del mundo natural para construir sistemas de clasificación.</p>
+                        <div class="text-6xl mt-4">🌿</div>
+                    </div>
+                </div>
+                <p class="text-center mt-8 text-lg bg-cyan-900/50 text-cyan-300 p-4 rounded-md">Ambos son <span class="font-bold">igualmente complejos y abstractos</span>. La mente es la misma.</p>
+            </div>
+            
+            <!-- Slide 13: El Tótem como Signo -->
+            <div class="slide w-full">
+                 <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-cyan-400">El Tótem como Signo</h2>
+                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1618962269038-e69848b8134a?q=80&w=1964&auto=format&fit=crop" alt="Tótem" class="rounded-lg shadow-lg mx-auto">
+                    </div>
+                    <div class="text-lg">
+                        <p class="mb-4">La identificación con un tótem (ej. clan del Lobo) <strong class="text-red-400">no es literal</strong>.</p>
+                        <p class="mb-4">Es una operación mental sofisticada para transformarse en un <strong class="text-white">signo para los demás</strong>.</p>
+                        <p>Así se crea un sistema de <strong class="text-cyan-400">diferencias sociales</strong> que da cohesión a la tribu.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 14: El Objetivo Final: "Disolver al Hombre" -->
+            <div class="slide w-full">
+                <div class="text-center flex flex-col justify-center items-center h-full" style="min-height: 60vh; background-image: url('https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?q=80&w=2070&auto=format&fit=crop'); background-size: cover; background-position: center; border-radius: 1rem;">
+                    <div class="bg-black bg-opacity-70 p-8 rounded-xl">
+                        <h2 class="text-4xl font-bold text-red-500 mb-4 tracking-tight">El Objetivo Final: "Disolver al Hombre"</h2>
+                        <p class="text-xl max-w-3xl mx-auto">La meta no es constituir al hombre, sino encontrar las invariantes de la mente, reintegrar la cultura en la naturaleza, y la vida en sus condiciones físico-químicas.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 15: La Mente como Caleidoscopio -->
+            <div class="slide w-full">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-cyan-400">La Mente como Caleidoscopio</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="text-lg">
+                        <p class="mb-4">La mente humana es un <strong class="text-white">sistema cerrado</strong>.</p>
+                        <p class="mb-4">Funciona con unos pocos elementos simples que se combinan de <strong class="text-cyan-400">múltiples formas</strong>, creando la diversidad cultural.</p>
+                        <p>La raíz de estas estructuras es <strong class="text-red-400">bioquímica y biofísica</strong>.</p>
+                    </div>
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1518312112833-8ab4a712c6f2?q=80&w=2070&auto=format&fit=crop" alt="Caleidoscopio" class="rounded-lg shadow-lg mx-auto">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 16: Conclusión Antropología -->
+            <div class="slide w-full text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-red-500 mb-6">Conclusión: Antihumanismo Radical</h2>
+                <div class="max-w-3xl mx-auto space-y-4 text-lg">
+                    <p>Lévi-Strauss lleva el antihumanismo a su máxima expresión.</p>
+                    <p>La cultura es un efecto de <span class="font-bold text-cyan-400">estructuras mentales inconscientes</span>.</p>
+                    <p class="text-2xl font-bold bg-slate-700 p-4 rounded-lg mt-6">El <span class="line-through text-gray-500">sujeto libre</span> es reemplazado por la <span class="text-cyan-400">estructura universal</span>.</p>
+                </div>
+            </div>
+
+            <!-- === TEMA 3: CRÍTICA DE LÉVI-STRAUSS A LA HISTORIA Y AL PROGRESO === -->
+            
+            <!-- Diapositiva 9: Título -->
+        <div id="slide-1" class="slide active flex-col justify-center items-center text-center p-8 rounded-lg md:p-16" style="background: linear-gradient(rgba(17, 24, 39, 0.8), rgba(17, 24, 39, 0.8)), url('https://images.unsplash.com/photo-1554147090-e1221a04a025?q=80&w=2070&auto=format&fit=crop') center/cover;">
+            <div class="slide-content">
+                <h1 class="text-4xl md:text-6xl font-black text-white uppercase tracking-wider leading-tight">La Crítica de Lévi-Strauss a la <span class="text-cyan-400">Historia</span> y al <span class="text-cyan-400">Progreso</span></h1>
+                <p class="mt-6 text-xl md:text-2xl text-gray-300">El mito favorito de la civilización moderna.</p>
+            </div>
+        </div>
+<!-- Diapositiva 10: El Adversario Filosófico: Jean-Paul Sartre -->
+        <div id="slide-2" class="slide p-8 md:p-12 items-center">
+            <div class="slide-content grid grid-cols-1 md:grid-cols-2 gap-8 items-center w-full">
+                <div class="md:pr-8">
+                    <h2 class="text-3xl md:text-4xl font-bold text-cyan-400 mb-4">El Adversario Filosófico</h2>
+                    <h3 class="text-2xl md:text-3xl font-bold text-white mb-6">Jean-Paul Sartre</h3>
+                    <ul class="space-y-4 text-lg text-gray-300">
+                        <li class="flex items-start"><span class="text-cyan-400 mr-3 mt-1">&#10148;</span><div><strong class="font-bold text-white">Humanismo Existencialista:</strong> El hombre es radicalmente libre y <span class="text-cyan-300">hace</span> la historia.</div></li>
+                        <li class="flex items-start"><span class="text-cyan-400 mr-3 mt-1">&#10148;</span><div>La historia tiene un <strong class="font-bold text-white">sentido</strong> y una <strong class="font-bold text-white">dirección</strong> dados por la acción humana.</div></li>
+                        <li class="flex items-start bg-red-900/30 p-3 rounded-lg"><span class="text-red-400 mr-3 mt-1">&#10007;</span><div><strong class="font-bold text-red-300">Crítica de Lévi-Strauss:</strong> Esto es una <span class="underline decoration-wavy decoration-red-400">ilusión</span> para preservar la idea de libertad.</div></li>
+                    </ul>
+                </div>
+                <div class="flex justify-center items-center">
+                    <img src="img1.png" alt="[Imagen de Jean-Paul Sartre]" class="rounded-lg shadow-lg w-full max-w-sm object-cover aspect-square">
+                </div>
+            </div>
+        </div>
+
+            <!-- Slide 11: La Historia como Método, no como Realidad -->
+            <div class="slide w-full">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-6 text-cyan-400">La Historia como Método, no como Realidad</h2>
+                <div class="max-w-3xl mx-auto bg-slate-700 p-6 rounded-lg">
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex items-start"><span class="text-red-400 mr-3 text-2xl">❌</span> La historia como "fuerza real" no existe.</li>
+                        <li class="flex items-start"><span class="text-cyan-400 mr-3 text-2xl">🗂️</span> Es un <span class="font-bold">método</span> para organizar un catálogo de eventos pasados.</li>
+                        <li class="flex items-start"><span class="text-cyan-400 mr-3 text-2xl">✍️</span> El historiador <span class="font-bold">elige e interpreta</span> los hechos de forma arbitraria, según su presente.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Slide 12: El Progreso como Mito Etnocéntrico -->
+            <div class="slide w-full">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-6 text-cyan-400">El Progreso como Mito Etnocéntrico</h2>
+                 <div class="max-w-3xl mx-auto bg-slate-700 p-6 rounded-lg">
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex items-start"><span class="text-red-400 mr-3 text-2xl">🤔</span> El "progreso" es una <span class="font-bold">ilusión</span> de nuestra civilización para sentirse superior.</li>
+                        <li class="flex items-start"><span class="text-cyan-400 mr-3 text-2xl">🌍</span> <span class="font-bold">Etnocentrismo:</span> Juzgamos a otras culturas comparándolas con la nuestra.</li>
+                        <li class="flex items-start"><span class="text-red-400 mr-3 text-2xl">💥</span> Nuestro "progreso" se construyó sobre la <span class="font-bold">violencia y destrucción</span> de otras culturas.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Slide 13: Sociedades "Frías" vs. "Calientes" -->
+            <div class="slide w-full">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-cyan-400">Sociedades "Frías" vs. "Calientes"</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                    <div class="bg-slate-700 p-6 rounded-lg border border-slate-600">
+                        <h3 class="text-2xl font-bold mb-3 text-blue-400">Sociedades "FRÍAS"</h3>
+                        <p class="text-lg">Buscan evitar la historia y el cambio. Priorizan el equilibrio. Son como <span class="font-bold">relojes</span>.</p>
+                        <div class="text-6xl mt-4">🕰️</div>
+                    </div>
+                    <div class="bg-slate-700 p-6 rounded-lg border border-slate-600">
+                        <h3 class="text-2xl font-bold mb-3 text-red-400">Sociedades "CALIENTES"</h3>
+                        <p class="text-lg">Generan cambio y conflicto constante. Producen orden a costa de desorden global (entropía). Son como <span class="font-bold">máquinas de vapor</span>.</p>
+                        <div class="text-6xl mt-4">🚂</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 14: Conclusión Lévi-Strauss -->
+            <div class="slide w-full text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-red-500 mb-6">Conclusión: Una Historia sin Sujeto</h2>
+                 <div class="max-w-3xl mx-auto space-y-4 text-lg">
+                    <p>No hay una "Humanidad" consciente que dirija los acontecimientos. La historia es un proceso <span class="font-bold text-cyan-400">sin sujeto</span>.</p>
+                    <p>La historia y el progreso son las narrativas que las sociedades "calientes" se cuentan para justificar su propio caos.</p>
+                    <p class="text-2xl font-bold bg-slate-700 p-4 rounded-lg mt-6">Nuestra historia es solo <span class="text-cyan-400">un mito más</span> entre miles.</p>
+                </div>
+            </div>
+            
+        </div>
+        
+
+        <!-- Navigation -->
+        <div class="bg-slate-900 px-8 py-4 flex justify-between items-center border-t border-slate-700">
+            <div>
+                <span id="current-slide" class="text-gray-400">1</span> / <span id="total-slides"></span>
+            </div>
+            <div class="flex space-x-4">
+                <button id="prev-btn" class="bg-cyan-500 hover:bg-cyan-600 text-black font-bold py-2 px-4 rounded-lg transition-colors disabled:bg-gray-600 disabled:cursor-not-allowed">Anterior</button>
+                <button id="next-btn" class="bg-cyan-500 hover:bg-cyan-600 text-black font-bold py-2 px-4 rounded-lg transition-colors">Siguiente</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const currentSlideSpan = document.getElementById('current-slide');
+            const totalSlidesSpan = document.getElementById('total-slides');
+
+            let currentSlide = 0;
+            const totalSlides = slides.length;
+
+            totalSlidesSpan.textContent = totalSlides;
+
+            function showSlide(index) {
+                slides.forEach((slide, i) => {
+                    slide.classList.remove('active');
+                    if (i === index) {
+                        slide.classList.add('active');
+                    }
+                });
+                currentSlideSpan.textContent = index + 1;
+                prevBtn.disabled = index === 0;
+                nextBtn.disabled = index === totalSlides - 1;
+
+                if (index === totalSlides - 1) {
+                    nextBtn.textContent = 'Finalizar';
+                } else {
+                    nextBtn.textContent = 'Siguiente';
+                }
+            }
+
+            prevBtn.addEventListener('click', () => {
+                if (currentSlide > 0) {
+                    currentSlide--;
+                    showSlide(currentSlide);
+                }
+            });
+
+            nextBtn.addEventListener('click', () => {
+                if (currentSlide < totalSlides - 1) {
+                    currentSlide++;
+                    showSlide(currentSlide);
+                }
+            });
+            
+            document.addEventListener('keydown', (e) => {
+                if(e.key === 'ArrowRight') {
+                    nextBtn.click();
+                } else if (e.key === 'ArrowLeft') {
+                    prevBtn.click();
+                }
+            });
+
+            showSlide(currentSlide);
+        });
+    </script>
+</body>
+</html>
+
